@@ -1,0 +1,302 @@
+#site-header{
+	padding: 0px 65px;
+	padding-bottom: 10px;
+	border-bottom: 5px black groove;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 65px;
+}
+
+#logo{
+	letter-spacing: 2px;
+	text-shadow: 3px 2px 2px grey;
+	font-size: 22px;
+	font-weight: bolder;
+	font-family: Lucida Handwriting, cursive;
+	transition: 0.4s;
+}
+
+#logo:hover{
+	cursor: default;
+	font-size: 25px;
+}
+
+.nav-links{
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	gap: 2.5rem;
+}
+
+a{
+	color: black;
+	font-family: Monaco, monospace;
+	font-size: 18px;
+	font-weight: bold;
+	text-decoration: none;
+	white-space: nowrap;
+	display: inline-block;
+	transition: 0.2s;
+}
+
+a:hover{
+	cursor: pointer;
+	opacity: 0.75;
+	font-size: 20px;
+	text-shadow: 2px 1px 1px lightgrey;
+}
+
+main{
+	margin: 2rem 7rem;
+	padding-top: 1rem;
+	display: grid;
+	grid-template-columns: 3fr 1fr;
+	gap: 2.5rem;
+	padding-bottom: 4rem;
+	border-bottom: 5px black groove;
+}
+
+.hero{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 2rem;
+	border-bottom: 3px black solid;
+}
+
+.hero-fig{
+	margin: 0px;
+	padding: 18px;
+	width: 25rem;
+	height: 25rem;
+	font-size: 15px;
+	letter-spacing: 0.03rem;
+	font-family: Courier New, monospace;
+}
+
+.hero-fig img{
+	width: 100%;
+	height: 95%;
+	object-fit: cover;
+}
+
+.hero-info{
+	box-sizing: border-box;
+	padding: 10px;
+	width: 27rem;
+	padding: 2rem;
+}
+
+.hero-info p{
+	font-size: 14px;
+}
+
+.hero-info h1{
+	font-size: 35px;
+	font-family: Lucida Handwriting, cursive;
+	font-weight: bolder;
+	text-align: center;
+}
+
+h2{
+	font-family: Lucida Console, monospace;
+}
+
+#courses {
+	padding-bottom: 2rem;
+	border-bottom: 3px black solid;
+}
+
+.courses-view{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.6rem;
+	justify-content: center;
+}
+
+.course{
+	width: 16rem;
+	height: 23srem;
+	padding: 1rem;
+	background-color: skyblue;
+	border-radius: 13px;
+	text-align: center;
+	transition: 0.3s;
+}
+
+.course:hover{
+	cursor: pointer;
+	width: 16.5rem;
+	height:23.5rem;
+	border: 1px solid;
+}
+
+.course img{
+	width: 100%;
+	height: 50%;
+}
+
+#resources{
+	padding-bottom: 2rem;
+	border-bottom: 3px black solid;
+}
+
+.resources-view{
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 1.5rem;
+}
+
+.resource{
+	width: 40rem;
+	height: 6rem;
+	text-align: center;
+	background-color: beige;
+	border-radius: 20px;
+	transition: 0.3s;
+}
+
+.resource:hover{
+	cursor: pointer;
+	width: 40.5rem;
+	height: 6.5rem;
+	border: 1px solid;
+}
+
+.tutorials-view{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 3rem;
+}
+
+.tutorial{
+	width: 27rem;
+	height: 25rem;
+	background-color: lavender;
+	border-radius: 13px;
+	padding: 0.7rem;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.tutorial:hover{
+	cursor: pointer;
+	width: 27.5rem;
+	height: 25.5rem;
+	border: 1px solid;
+}
+
+video{
+	width: 100%;
+	height: 70%;
+}
+
+aside{
+	padding: 1rem;
+	height: 25rem;
+	border: 2px solid;
+	border-radius: 13px;
+}
+
+footer{
+	font-size: 12px;
+	text-align: center;
+}
+
+footer h5{
+	font-family: Lucida Handwriting, cursive;
+	font-size: 15px;
+}
+
+@media(max-width: 768px){
+	#site-header{
+		flex-direction: column;
+		gap: 2rem;
+	}
+	.content{
+		width: 768px;
+	}
+	main{
+		grid-template-columns: repeat(1, 1fr);
+		margin: 0px;
+	}
+	.hero{
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		padding: 3rem;
+		width: 650px;
+	}
+	#courses{
+		width: 750px;
+	}
+	.courses-view{
+		grid-template-columns: repeat(2, 1fr);
+		margin-left: 4rem;
+		width: 38rem;
+		gap: 2rem;
+	}
+	#resources{
+		width: 750px;
+	}
+	#tutorials
+	{
+		width: 750px;
+		padding-bottom: 2rem;
+		border-bottom: 3px black solid;
+	}
+	.tutorials-view{
+		flex-direction: column;
+	}
+	#about{
+		width: 700px;
+	}
+}
+
+@media(max-width: 480px){
+	body{
+		margin-left: 100px;
+	}
+	.hero{
+		width: 410px;
+		padding: 1.5rem;
+	}
+	#courses{
+		width: 410px;
+	}
+	.courses-view{
+		grid-template-columns: repeat(1, 1fr);
+		margin-left: 4rem;
+		width: 25rem;
+	}
+	#resources{
+		width: 410px;
+	}
+	.resources-view{
+		width: 400px;
+	}
+	.resource{
+		width: 20rem;
+	}
+	#tutorials
+	{
+		width: 410px;
+	}
+	.tutorials-view{
+		width: 25rem;
+	}
+	.tutorial{
+		width: 20rem;
+	}
+	#about{
+		width: 380px;
+	}
+}
