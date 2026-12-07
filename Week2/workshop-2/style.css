@@ -128,6 +128,12 @@ h2{
 	transition: 0.3s;
 }
 
+.category{
+	display: flex;
+	justify-content: space-between;
+	font-size: 15px;
+}
+
 .course:hover{
 	cursor: pointer;
 	width: 16.5rem;
@@ -138,6 +144,15 @@ h2{
 .course img{
 	width: 100%;
 	height: 50%;
+}
+
+.courseSummeries{
+	margin-top: 1rem;
+}
+
+#beginnerCourses {
+	padding-bottom: 2rem;
+	border-bottom: 3px black solid;
 }
 
 #resources{
@@ -244,6 +259,9 @@ footer h5{
 		width: 38rem;
 		gap: 2rem;
 	}
+	#beginnerCourses{
+		width: 750px;
+	}
 	#resources{
 		width: 750px;
 	}
@@ -276,6 +294,9 @@ footer h5{
 		grid-template-columns: repeat(1, 1fr);
 		margin-left: 4rem;
 		width: 25rem;
+	}
+	#beginnerCourses{
+		width: 410px;
 	}
 	#resources{
 		width: 410px;
