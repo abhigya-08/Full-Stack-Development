@@ -3,7 +3,7 @@ require __DIR__ . '/connect.php';
 
 $id = $_GET['id'] ?? '';
 
-$stmt = $pdo->prepare('SELECT course_id, title FROM Course WHERE course_id = :id');
+$stmt = $pdo->prepare('SELECT course_id, title, MainImage FROM Course WHERE course_id = :id');
 $stmt->execute(['id' => $id]);
 $record = $stmt->fetch();
 if (!$record) {
@@ -15,6 +15,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     try {
         $del = $pdo->prepare('DELETE FROM Course WHERE course_id = :id');
         $del->execute(['id' => $id]);
+        if (!empty($record['MainImage'])) {
+            $path = __DIR__ . '/uploads/'
+                . basename($record['MainImage']);
+            if (is_file($path)) {
+                unlink($path);
+            }
+        }
         header('Location: index.php');
         exit;
     } catch (PDOException $e) {
